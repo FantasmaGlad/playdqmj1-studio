@@ -28,7 +28,7 @@
 
 ## Where it stands
 
-This repository holds no code. The workshop needs the formats and the rules of the game, which [playdqmj1-decomp](https://github.com/FantasmaGlad/playdqmj1-decomp) establishes first.
+This repository holds no code yet. The workshop is planned after the complete game.
 
 ## Contributing
 
