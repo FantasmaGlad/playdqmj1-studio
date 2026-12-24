@@ -28,7 +28,7 @@
 
 ## Où en est le dépôt
 
-Ce dépôt ne contient aucun code. L'atelier demande les formats et les règles du jeu, que [playdqmj1-decomp](https://github.com/FantasmaGlad/playdqmj1-decomp) établit d'abord.
+Ce dépôt ne contient encore aucun code. L'atelier est prévu après le jeu complet.
 
 ## Contribuer
 
