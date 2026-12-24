@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://play.dqmj1.wiki"><b>Play</b></a> ·
+  <a href="https://play.dqmj1.wiki"><b>Open the viewer</b></a> ·
   <a href="docs/SECURITY.md">Security</a>
 </p>
 
