@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Dragon Quest Monsters Joker (Nintendo DS), atelier de création pour les modèles, le monde, les données et les événements. Prévu, pas encore de code.
+  Dragon Quest Monsters Joker (DQMJ1, Nintendo DS), atelier de création pour les modèles, le monde, les données et les événements. Prévu, pas encore de code.
 </p>
 
 <p align="center">

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Dragon Quest Monsters Joker (Nintendo DS), creation workshop for models, world, data and events. Planned, no code yet.
+  Dragon Quest Monsters Joker (DQMJ1, Nintendo DS), creation workshop for models, world, data and events. Planned, no code yet.
 </p>
 
 <p align="center">
